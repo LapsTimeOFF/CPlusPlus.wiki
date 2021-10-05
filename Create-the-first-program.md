@@ -8,4 +8,3 @@ I will explain that to you in few steps :<br>
     3. Import the main library like that :<br>
     `#include <iostream>`<br>
     4. Like in every language of development will do the **FAMOUS** *Hello World !*<br>
-    But now I need to go. Bye Bye (It's not a joke I really need to go when I write this page)
